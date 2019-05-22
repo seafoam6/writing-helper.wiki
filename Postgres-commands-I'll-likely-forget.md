@@ -1,1 +1,2 @@
 - `/du` - list users
+- `/q` - quit postgres
