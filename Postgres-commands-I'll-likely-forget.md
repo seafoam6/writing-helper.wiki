@@ -1,3 +1,4 @@
+- `psql [dbname] [dbuser]` - start postgres command line
 - `/du` - list users
 - `/list` - list databases
 - `/q` - quit postgres
